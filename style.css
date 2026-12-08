@@ -77,12 +77,12 @@ p, span:not(.gallery-counter) {
     align-items: flex-start;
     width: 100%;
     gap: 15px;
-    flex-wrap: nowrap; /* ЗАПРЕЩАЕМ перенос кнопки на новую строку */
+    flex-wrap: nowrap; 
 }
 
 .header-text {
-    flex: 1 1 auto; /* Текст может сжиматься */
-    min-width: 0;   /* Разрешаем тексту сжиматься меньше минимального размера контента */
+    flex: 1 1 auto; 
+    min-width: 0;   
 }
 
 .header-text h1 {

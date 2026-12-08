@@ -54,7 +54,7 @@ const galleryData = {
         { image: "images2/stock_3.png", author: "@vavilon_iya" },
         { image: "images2/stock_4.png", author: "@vavilon_iya" },
         { image: "images2/stock_5.png", author: "@demeureofdev" },
-        { image: "images2/stock_6.png", author: "@practlin" },
+        { image: "images2/stock_6.png", author: "@angeprt" },
         { image: "images2/stock_7.png", author: "@angeprt" },
         { image: "images2/stock_8.png", author: "@bylunviv" },
         { image: "images2/stock_9.png", author: "@moons_empire on vk" },
@@ -113,7 +113,7 @@ const galleryData = {
         { image: "images2/real_2.png", author: "@PERSE999" },
         { image: "images2/real_3.png", author: "@drtlagle" },
         { image: "images2/real_4.png", author: "@S7HEAVEN" },
-        { image: "images2/real_5.png", author: "@nilya4" },
+        { image: "images2/real_5.png", author: "@VANIL4APORT" },
         { image: "images2/real_6.png", author: "@Sh1qin" },
         { image: "images2/real_7.png", author: "@ohanchive" },
         { image: "images2/real_8.png", author: "@vio1aun" },
@@ -171,7 +171,7 @@ const galleryData = {
     "signature": [
         { image: "images2/sig_1.png", author: "@aimelidesign | @jKsm17" },
         { image: "images2/sig_2.png", author: "@port_sugar002" },
-        { image: "images2/sig_3.png", author: "@kokichirelate" },
+        { image: "images2/sig_3.png", author: "@practlin" },
         { image: "images2/sig_4.png", author: "@demeureofdev" },
         { image: "images2/sig_5.png", author: "@vavilon_iya" },
         { image: "images2/sig_6.png", author: "@vavilon_iya" },
@@ -217,7 +217,7 @@ const galleryData = {
         { image: "images/grunge_10.png", author: "@vio1aun" }
     ],
     "gothic": [
-        { image: "images/goth_1.png", author: "@vanblood" },
+        { image: "images/goth_1.png", author: "@allwithoutsense" },
         { image: "images/goth_2.png", author: "@kvthport" },
         { image: "images/goth_3.png", author: "@ohanchive" },
         { image: "images/goth_4.png", author: "@ohanchive" },
@@ -238,7 +238,7 @@ const galleryData = {
         { image: "images2/retro_7.png", author: "@r1drm" },
         { image: "images2/retro_8.png", author: "@r1drm" },
         { image: "images2/retro_9.png", author: "@driftsking" },
-        { image: "images2/retro_10.png", author: "@vanblood" }
+        { image: "images2/retro_10.png", author: "@allwithoutsense" }
     ],
     "newjeans": [
         { image: "images2/nj_1.png", author: "_evyssdsgn on Instagram" },
